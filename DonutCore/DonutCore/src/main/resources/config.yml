@@ -1,0 +1,138 @@
+# DonutCore config. All text uses MiniMessage: https://docs.advntr.dev/minimessage/format.html
+prefix: "<gradient:#ff8a00:#ff4fd8><bold>DONUT</bold></gradient> <dark_gray>» <gray>"
+
+economy:
+  starting-money: 1000
+  min-pay: 1
+
+shards:
+  per-kill: 1
+
+# Players standing inside the AFK zone earn shards. Set the spot with /setafk
+afk:
+  radius: 15
+  shard-interval-seconds: 60
+  shards-per-interval: 1
+
+teleport:
+  warmup-seconds: 3
+  tpa-timeout-seconds: 60
+
+rtp:
+  world: world
+  min-radius: 500
+  max-radius: 10000
+  cooldown-seconds: 30
+
+homes:
+  default-limit: 3
+
+bounty:
+  min-amount: 1000
+
+auction:
+  title: "<gradient:#ff8a00:#ff4fd8>Auction House</gradient>"
+  max-listings: 5
+  duration-hours: 48
+  tax-percent: 5
+  min-price: 1
+  max-price: 1000000000000
+
+scoreboard:
+  enabled: true
+  title: "<gradient:#ff8a00:#ff4fd8><bold>YOURSERVER</bold></gradient>"
+  # Placeholders: %player% %money% %shards% %kills% %deaths% %playtime% %bounty% %online% %ping%
+  lines:
+    - "<dark_gray><st>                    </st>"
+    - "<green>$ <white>Money <green>%money%"
+    - "<light_purple>★ <white>Shards <light_purple>%shards%"
+    - "<red>⚔ <white>Kills <red>%kills%"
+    - "<gray>  <white>Deaths <gray>%deaths%"
+    - "<yellow>  <white>Playtime <yellow>%playtime%"
+    - "<gold>  <white>Bounty <gold>$%bounty%"
+    - ""
+    - "<gray>%online% online <dark_gray>| <gray>%ping%ms"
+
+tab:
+  header: "<gradient:#ff8a00:#ff4fd8><bold>YOURSERVER</bold></gradient>\n<gray>Welcome, <white>%player%"
+  footer: "<gray>Money <green>$%money% <dark_gray>| <gray>Shards <light_purple>%shards%\n<dark_gray>%online% online"
+
+shop:
+  title: "<gradient:#ff8a00:#ff4fd8>Shop"
+  categories:
+    blocks:
+      icon: GRASS_BLOCK
+      name: "<green>Blocks"
+      items:
+        DIRT: 2
+        COBBLESTONE: 3
+        STONE: 4
+        OAK_LOG: 8
+        SAND: 4
+        GLASS: 6
+        OBSIDIAN: 60
+        END_STONE: 20
+        NETHERRACK: 2
+    gear:
+      icon: DIAMOND_SWORD
+      name: "<aqua>Gear"
+      items:
+        IRON_SWORD: 120
+        IRON_PICKAXE: 150
+        DIAMOND_SWORD: 900
+        DIAMOND_PICKAXE: 1100
+        DIAMOND_HELMET: 1500
+        DIAMOND_CHESTPLATE: 2400
+        DIAMOND_LEGGINGS: 2100
+        DIAMOND_BOOTS: 1200
+        SHIELD: 200
+        BOW: 100
+        ARROW: 5
+    food:
+      icon: COOKED_BEEF
+      name: "<gold>Food"
+      items:
+        BREAD: 10
+        COOKED_BEEF: 20
+        GOLDEN_CARROT: 40
+        GOLDEN_APPLE: 400
+    misc:
+      icon: ENDER_PEARL
+      name: "<light_purple>Misc"
+      items:
+        ENDER_PEARL: 150
+        EXPERIENCE_BOTTLE: 100
+        TNT: 150
+        TOTEM_OF_UNDYING: 5000
+        WATER_BUCKET: 50
+        LAVA_BUCKET: 80
+
+# Price per item for the /sell menu (plain, unenchanted, unrenamed items only)
+sell-prices:
+  COBBLESTONE: 1
+  OAK_LOG: 3
+  COAL: 5
+  COPPER_INGOT: 8
+  IRON_INGOT: 20
+  GOLD_INGOT: 30
+  REDSTONE: 5
+  LAPIS_LAZULI: 6
+  QUARTZ: 8
+  DIAMOND: 150
+  DIAMOND_BLOCK: 1350
+  EMERALD: 100
+  ANCIENT_DEBRIS: 700
+  NETHERITE_SCRAP: 650
+  NETHERITE_INGOT: 3000
+  STRING: 3
+  BONE: 4
+  GUNPOWDER: 10
+  ROTTEN_FLESH: 1
+  BLAZE_ROD: 30
+  ENDER_PEARL: 50
+  WHEAT: 2
+  CARROT: 2
+  POTATO: 2
+  SUGAR_CANE: 2
+  PUMPKIN: 4
+  MELON_SLICE: 1
